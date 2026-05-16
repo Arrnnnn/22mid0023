@@ -1,0 +1,10 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware — sends structured logs to AffordMed evaluation server",
+  "main": "logger.js",
+  "dependencies": {
+    "axios": "1.7.2",
+    "dotenv": "16.4.5"
+  }
+}

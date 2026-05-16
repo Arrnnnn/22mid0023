@@ -1,0 +1,14 @@
+{
+  "name": "notification-app-be",
+  "version": "1.0.0",
+  "description": "Campus Notifications Backend — Priority Inbox with Min-Heap",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "1.7.2",
+    "dotenv": "16.4.5",
+    "express": "4.19.2"
+  }
+}
